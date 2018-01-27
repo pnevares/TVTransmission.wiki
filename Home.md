@@ -25,7 +25,11 @@ Narriative
 The TV you're fixing is a mind control device
 If you successfully fix it and save a lot of money the government successfully controls the population
 You don't know this until you meet the win conditions (perfectly?)
+First level: you mind control yourself?
+Second level: you mind control a group of people
+Third level: you mind control a whole town
 
+(Hidden second playthrough: you take the batteries out of your remote, throw them in the trash, and stop the cycle)
 
 
 Options for failure

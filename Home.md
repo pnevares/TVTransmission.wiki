@@ -8,6 +8,9 @@ There's a gear at the start and at the end
 A set number of spokes at set positions
 Laid out so that a certain gear in each position will cause the final gear to move at the right speed
 If the wrong gears are used, the final gear might still move but too fast/slow/etc
+If fixing the TV takes too long or is left broken for too long, you lose money
+Money is at a ridiculous scale (Millions or billions or rubles)
+
 
 
 The Remote
@@ -16,6 +19,12 @@ One button for each type of gear
 Up/down/left/right to navigate between posts
 
 
+
+Narriative
+----------
+The TV you're fixing is a mind control device
+If you successfully fix it and save a lot of money the government successfully controls the population
+You don't know this until you meet the win conditions (perfectly?)
 
 
 
